@@ -1,61 +1,113 @@
-# ESP32 Embedded Systems Projects
+# ⚡ ESP32 Embedded Systems Portfolio
 
-## Overview
+<p align="center">
+  **Exploring Embedded Systems, Microcontrollers & IoT**
+  
+  Practical ESP32 projects focused on hardware interfacing, Embedded C/C++, sensor integration, and real-world IoT applications.
+</p>
 
-This repository contains practical projects developed using the ESP32 microcontroller, Embedded C/C++, sensors, and IoT concepts.
+---
 
-The projects focus on understanding microcontroller programming, GPIO interfacing, sensor integration, and basic IoT applications.
+## 🚀 About This Repository
 
-Projects are developed and tested using simulation platforms because physical hardware is not currently available.
+Welcome to my **ESP32 Embedded Systems Portfolio**!
 
-## Projects
+This repository documents my hands-on learning and development in embedded systems using the ESP32 microcontroller.
 
-### 01. LED and Button Control
+Each project focuses on applying engineering concepts through practical implementation, simulation, testing, and documentation.
 
-**Topics covered:**
-- GPIO configuration
-- Digital input and output
-- LED control
-- Push-button interfacing
-- INPUT_PULLUP
-- Button state detection
-- Debouncing using millis()
+The goal is to build a strong foundation in microcontroller programming and gradually explore advanced embedded technologies.
+
+## 🧩 Project Showcase
+
+### 01 | LED & Push Button Control
+
+**GPIO Interfacing • Digital I/O • Button Debouncing**
+
+A collection of ESP32 projects exploring digital input/output and push-button interaction.
+
+**What I implemented:**
+- LED control using GPIO pins
+- Push-button interfacing with `INPUT_PULLUP`
+- Button state detection and edge detection
+- LED toggle functionality
+- Software debouncing using `millis()`
 
 **Subprojects:**
-- Basic Button–LED Control
-- Toggle LED with Button
-- Debounced Toggle LED
 
-### 02. IoT Sensor Monitoring System
+| Subproject | Key Concept |
+|---|---|
+| Basic Button–LED Control | Digital input/output |
+| Toggle LED with Button | State management |
+| Debounced Toggle LED | Debouncing and timing |
 
-An ESP32-based temperature and humidity monitoring project using a DHT22 sensor.
+**Simulation:** Wokwi
 
-**Features:**
-- Temperature monitoring
-- Humidity monitoring
+---
+
+### 02 | IoT Sensor Monitoring System
+
+**DHT22 • Environmental Monitoring • Alert System**
+
+An ESP32-based monitoring system that measures environmental conditions using a DHT22 temperature and humidity sensor.
+
+**Key Features:**
+- Real-time temperature monitoring
+- Humidity measurement
 - High-temperature detection
 - High- and low-humidity alerts
-- LED-based alert indication
-- Serial Monitor output
+- LED-based visual alert indication
+- Sensor readings through Serial Monitor
+- Sensor reading error handling
 
-**Technologies:**
-- ESP32
-- DHT22
-- Embedded C/C++
-- Arduino framework
-- Velxio simulation
+**Alert Conditions:**
 
-## Tools and Technologies
+| Parameter | Condition | Result |
+|---|---|---|
+| Temperature | ≥ 40°C | High-temperature warning |
+| Humidity | > 60% | High-humidity warning |
+| Humidity | < 30% | Low-humidity warning |
+| Humidity | 30–60% | Normal |
 
-- ESP32
-- Embedded C/C++
-- Arduino framework
-- Wokwi
-- Velxio
-- VS Code
-- Git and GitHub
+**Hardware Configuration:**
 
-## Repository Structure
+| Component | ESP32 Connection |
+|---|---|
+| DHT22 VCC | 3.3V |
+| DHT22 DATA | GPIO 16 |
+| DHT22 GND | GND |
+| LED | GPIO 4 through 220Ω resistor |
+
+**Simulation:** Velxio
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Microcontroller | ESP32 |
+| Programming | Embedded C/C++ |
+| Framework | Arduino |
+| Sensors | DHT22 |
+| Simulation | Wokwi, Velxio |
+| Development | VS Code |
+| Version Control | Git, GitHub |
+
+## 🧠 Concepts & Skills Demonstrated
+
+- Microcontroller GPIO configuration
+- Digital input and output
+- Sensor interfacing
+- Conditional logic and state management
+- Button debouncing
+- Time-based programming using `millis()`
+- Serial communication and debugging
+- Threshold-based alert systems
+- Simulation-based testing
+- Project documentation and version control
+
+## 📁 Repository Structure
 
 ```text
 ESP32-Embedded-Systems/
@@ -75,15 +127,38 @@ ESP32-Embedded-Systems/
 └── README.md
 ```
 
-## Future Improvements
+## 🧪 Development & Testing
 
-- UART, SPI, and I2C communication
-- ADC and PWM interfacing
-- Interrupts and timers
-- Wi-Fi-based IoT applications
-- MQTT communication
-- Advanced sensor monitoring
+Projects are developed and tested using simulation platforms because physical ESP32 hardware is currently unavailable.
 
-## Note
+Testing includes:
+- Verifying GPIO input and output behavior
+- Checking sensor readings
+- Testing different temperature and humidity conditions
+- Validating alert conditions
+- Checking LED response under normal and abnormal conditions
 
-All projects are simulation-based unless explicitly mentioned otherwise. Simulation results do not replace testing on physical ESP32 hardware.
+**Note:** Simulation results demonstrate software behavior in the simulator. Physical hardware validation remains a future step.
+
+## 🗺️ Development Roadmap
+
+The following topics are planned for future projects:
+
+- [ ] UART communication
+- [ ] SPI and I2C protocols
+- [ ] ADC and PWM interfacing
+- [ ] Interrupts and hardware timers
+- [ ] ESP32 Wi-Fi and Bluetooth
+- [ ] FreeRTOS fundamentals
+- [ ] MQTT-based IoT communication
+- [ ] Advanced sensor monitoring applications
+
+## 🎯 Project Goal
+
+To develop practical embedded systems knowledge by building progressively more advanced projects, strengthening programming skills, and exploring the connection between electronics, firmware, and IoT applications.
+
+---
+
+<p align="center">
+  **Built with curiosity, tested through simulation, and documented through practice.**
+</p>
