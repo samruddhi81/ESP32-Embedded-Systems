@@ -1,4 +1,4 @@
-# ⚡ ESP32 Embedded Systems Portfolio
+# ⚡  Embedded Systems 
 
 <p align="center">
   **Exploring Embedded Systems, Microcontrollers & IoT**
