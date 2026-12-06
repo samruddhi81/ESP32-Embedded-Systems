@@ -42,3 +42,6 @@ The system reads sensor values, checks them against predefined thresholds, displ
 | Humidity | Above 60% | High humidity warning |
 | Humidity | Below 30% | Low humidity warning |
 | Humidity | 30% to 
+
+## Software Implementation:
+For the Python Flask backend, SQLite database, and web dashboard implementation of this project, please refer to the source code and software components IoT-Software-Dashboard Repository.
