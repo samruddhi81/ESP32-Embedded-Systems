@@ -1,73 +1,89 @@
-# ESP32 LED and Push Button Control
+# ESP32 Embedded Systems Projects
 
-## Project Overview
-This project contains three ESP32 simulation exercises using an LED and a push button. The projects demonstrate GPIO input/output, button state detection, LED control, and software debouncing.
+## Overview
 
-All three projects were created and simulated using **Wokwi**.
+This repository contains practical projects developed using the ESP32 microcontroller, Embedded C/C++, sensors, and IoT concepts.
+
+The projects focus on understanding microcontroller programming, GPIO interfacing, sensor integration, and basic IoT applications.
+
+Projects are developed and tested using simulation platforms because physical hardware is not currently available.
 
 ## Projects
 
-### 1. Basic Button–LED Control
-- Controls an LED using a push button.
-- Uses `INPUT_PULLUP` for button input.
-- Demonstrates basic GPIO operations.
+### 01. LED and Button Control
 
-**Wokwi Simulation:**  
-https://wokwi.com/projects/482188867107059713
+**Topics covered:**
+- GPIO configuration
+- Digital input and output
+- LED control
+- Push-button interfacing
+- INPUT_PULLUP
+- Button state detection
+- Debouncing using millis()
 
-### 2. Toggle LED with Push Button
-- Toggles the LED state with each button press.
-- Uses a Boolean variable to remember the LED state.
-- Uses edge detection to identify a new button press.
+**Subprojects:**
+- Basic Button–LED Control
+- Toggle LED with Button
+- Debounced Toggle LED
 
-**Wokwi Simulation:**  
-https://wokwi.com/projects/482187826677043201
+### 02. IoT Sensor Monitoring System
 
-### 3. Debounced Toggle LED
-- Prevents unwanted multiple toggles caused by button bouncing.
-- Uses `millis()` for non-blocking timing.
-- Tracks raw and stable button states.
+An ESP32-based temperature and humidity monitoring project using a DHT22 sensor.
 
-**Wokwi Simulation:**  
-https://wokwi.com/projects/482186325395609601
+**Features:**
+- Temperature monitoring
+- Humidity monitoring
+- High-temperature detection
+- High- and low-humidity alerts
+- LED-based alert indication
+- Serial Monitor output
 
-## Hardware Configuration (Simulated)
+**Technologies:**
+- ESP32
+- DHT22
+- Embedded C/C++
+- Arduino framework
+- Velxio simulation
 
-- ESP32 development board
-- LED
-- 220Ω resistor
-- Push button
-- Connecting wires
+## Tools and Technologies
 
-## GPIO Connections
+- ESP32
+- Embedded C/C++
+- Arduino framework
+- Wokwi
+- Velxio
+- VS Code
+- Git and GitHub
 
-| Component | ESP32 Connection |
-|---|---|
-| LED anode (through 220Ω resistor) | GPIO 2 |
-| LED cathode | GND |
-| Push button terminal 1 | GPIO 4 |
-| Push button terminal 2 | GND |
+## Repository Structure
 
-The button uses the ESP32's internal pull-up configuration (`INPUT_PULLUP`).
-
-## Concepts Learned
-
-- GPIO input and output
-- Digital input and output functions
-- `pinMode()` and `digitalWrite()`
-- `digitalRead()`
-- Boolean state management
-- Button edge detection
-- Software debouncing
-- Non-blocking timing using `millis()`
-
-## Tools Used
-
-- Arduino IDE-compatible ESP32 code
-- Wokwi online simulator
-- C/C++ (Arduino framework)
+```text
+ESP32-Embedded-Systems/
+│
+├── 01-LED-Button-Control/
+│   ├── basic_button_led/
+│   ├── toggle_led/
+│   ├── debounced_toggle_led/
+│   └── README.md
+│
+├── 02-IoT-Sensor-Monitoring/
+│   ├── diagram.json
+│   ├── libraries.txt
+│   ├── sketch.ino
+│   └── README.md
+│
+└── README.md
+```
 
 ## Future Improvements
 
-- Add multiple LEDs and buttons.
-- Explore interrupts and additional GPIO features.
+- UART, SPI, and I2C communication
+- ADC and PWM interfacing
+- Interrupts and timers
+- Wi-Fi-based IoT applications
+- MQTT communication
+- Advanced sensor monitoring
+
+## Note
+
+All projects are simulation-based unless explicitly mentioned otherwise. Simulation results do not replace testing on physical ESP32 hardware.
