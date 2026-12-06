@@ -153,10 +153,6 @@ The following topics are planned for future projects:
 - [ ] MQTT-based IoT communication
 - [ ] Advanced sensor monitoring applications
 
-## 🎯 Project Goal
-
-To develop practical embedded systems knowledge by building progressively more advanced projects, strengthening programming skills, and exploring the connection between electronics, firmware, and IoT applications.
-
 ---
 
 <p align="center">
