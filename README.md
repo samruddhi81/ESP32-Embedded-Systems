@@ -154,7 +154,3 @@ The following topics are planned for future projects:
 - [ ] Advanced sensor monitoring applications
 
 ---
-
-<p align="center">
-  **Built with curiosity, tested through simulation, and documented through practice.**
-</p>
