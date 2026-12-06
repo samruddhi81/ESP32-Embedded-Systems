@@ -44,4 +44,5 @@ The system reads sensor values, checks them against predefined thresholds, displ
 | Humidity | 30% to 
 
 ## Software Implementation:
-For the Python Flask backend, SQLite database, and web dashboard implementation of this project, please refer to the source code and software components IoT-Software-Dashboard Repository.
+For the Python Flask backend, SQLite database, and web dashboard implementation of this project, please refer to the source code and software components [IoT-Sensor-Dasboard Repository](https://github.com/samruddhi81/IoT-Sensor-Dashboard).
+.
