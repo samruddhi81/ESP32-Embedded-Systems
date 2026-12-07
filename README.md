@@ -57,7 +57,7 @@ A collection of ESP32 projects exploring digital input/output and push-button in
 
 ---
 
-### 02 | IoT Sensor Monitoring System
+### 02 | ESP32-Environmental-Monitoring
 
 **DHT22 • Environmental Monitoring • Alert System**
 
