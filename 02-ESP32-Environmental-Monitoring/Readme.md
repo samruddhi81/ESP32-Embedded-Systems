@@ -64,9 +64,7 @@ These thresholds are configurable demonstration values, not universal environmen
 
 ## Simulation
 
-This project can be tested using an ESP32 simulator.
 
-**Note:** The project has been developed and tested in simulation. Physical hardware testing has not been performed.
 
 ## Optional IoT Extension
 
@@ -109,9 +107,6 @@ It demonstrates:
 - Displaying sensor readings on a web dashboard.
 - HTML, CSS, and JavaScript integration.
 
-The dashboard is a separate, reusable software project. It can be adapted for this ESP32 project or other compatible IoT sensor projects.
-
-**Important:** The dashboard is not required to run the embedded project. The ESP32 monitoring and LED alert functionality works independently.
 
 ## Future Improvements
 
