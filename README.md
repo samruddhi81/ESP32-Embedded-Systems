@@ -145,7 +145,7 @@ ESP32-Embedded-Systems/
 │   ├── debounced_toggle_led/
 │   └── README.md
 │
-├── 02-IoT-Sensor-Monitoring/
+├── 02-ESP32-Environmental-Monitoring/
 │   ├── diagram.json
 │   ├── libraries.txt
 │   ├── sketch.ino
