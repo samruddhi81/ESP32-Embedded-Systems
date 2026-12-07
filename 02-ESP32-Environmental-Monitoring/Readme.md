@@ -64,7 +64,7 @@ These thresholds are configurable demonstration values, not universal environmen
 
 ## Simulation
 
-
+For the Python Flask backend, SQLite database, and web dashboard implementation of this project, please refer to the source code and software components [IoT-Sensor-Dasboard Repository](https://github.com/samruddhi81/IoT-Sensor-Dashboard).
 
 ## Optional IoT Extension
 
@@ -95,9 +95,8 @@ DHT22 Sensor
 
 ### Software Reference
 
-For the optional IoT extension, refer to my separate project:
+For the optional IoT extension, the Python Flask backend, SQLite database, and web dashboard implementation of this project, please refer to the source code and software components [IoT-Sensor-Dasboard Repository](https://github.com/samruddhi81/IoT-Sensor-Dashboard).
 
-**[IoT Sensor Dashboard](https://github.com/samruddhi81/IoT-Sensor-Dashboard)**
 
 It demonstrates:
 
