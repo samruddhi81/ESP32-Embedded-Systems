@@ -1,10 +1,10 @@
-# ⚡ ESP32 Embedded Systems 
+# ⚡ ESP32 Embedded Systems
 
 <p align="center">
 
 **Exploring Embedded Systems, Microcontrollers & IoT**
 
-Practical ESP32 projects focused on hardware interfacing, Embedded C/C++, sensor integration, and real-world IoT applications.
+Practical ESP32 projects focused on hardware interfacing, Embedded C/C++, sensor integration, automation, and real-world applications.
 
 </p>
 
@@ -57,7 +57,7 @@ A collection of ESP32 projects exploring digital input/output and push-button in
 
 ---
 
-### 02 | ESP32-Environmental-Monitoring
+### 02 | ESP32 Environmental Monitoring
 
 **DHT22 • Environmental Monitoring • Alert System**
 
@@ -92,7 +92,7 @@ An ESP32-based environmental monitoring system using a DHT22 sensor to measure t
 
 **Live Simulation:**
 
-[▶ Run IoT Sensor Monitoring Simulation on Velxio](https://velxio.dev/samruddhi-2400151205/dht22-to-ngrok-https-upload-esp32/)
+[▶ Run Environmental Monitoring Simulation on Velxio](https://velxio.dev/samruddhi-2400151205/dht22-to-ngrok-https-upload-esp32/)
 
 **Concepts Learned:**
 - DHT22 sensor interfacing
@@ -107,6 +107,83 @@ An ESP32-based environmental monitoring system using a DHT22 sensor to measure t
 
 ---
 
+### 03 | Smart Agriculture Monitoring and Automated Irrigation System
+
+**Soil Moisture Monitoring • ADC • Moving Average Filter • Automated Pump Control**
+
+An ESP32-based embedded system designed to monitor soil moisture and automate irrigation decisions based on predefined moisture thresholds.
+
+The system uses a capacitive soil moisture sensor to measure soil moisture, an RGB LED to indicate soil conditions, and an LED to represent pump operation.
+
+**Key Features:**
+- Soil moisture measurement using a capacitive sensor
+- ADC-based sensor data acquisition
+- Conversion of raw ADC readings into moisture percentage
+- Moving average filtering to reduce reading fluctuations
+- RGB LED indication for dry, moderate, and wet soil
+- Automatic pump control based on moisture thresholds
+- Hysteresis-based control to prevent frequent pump switching
+
+**Soil Moisture Conditions:**
+
+| Moisture Percentage | Soil Condition | RGB LED |
+|---|---|---|
+| ≤ 30% | Dry | Red |
+| > 30% and ≤ 60% | Moderate | Yellow |
+| > 60% | Wet | Green |
+
+**Pump Control Logic:**
+
+| Moisture Percentage | Pump State |
+|---|---|
+| ≤ 30% | ON |
+| > 30% and < 40% | Retains previous state |
+| ≥ 40% | OFF |
+
+Hysteresis prevents rapid ON/OFF switching when the moisture reading fluctuates near the threshold.
+
+**Hardware Configuration:**
+
+| Component | ESP32 Connection |
+|---|---|
+| Soil Moisture Sensor VCC | 3.3V |
+| Soil Moisture Sensor GND | GND |
+| Soil Moisture Sensor AOUT | GPIO 34 |
+| RGB LED Red | GPIO 25 |
+| RGB LED Green | GPIO 26 |
+| RGB LED Blue | GPIO 27 |
+| Pump Indicator LED | GPIO 18 |
+
+**Sensor Calibration (Simulator):**
+
+| Soil Condition | ADC Reading |
+|---|---:|
+| Dry | 3365 |
+| Wet | 0 |
+
+The simulator calibration values are used to convert ADC readings into a moisture percentage. Actual calibration may vary depending on the sensor and soil conditions.
+
+**Live Simulation:**
+
+[▶ Run Smart Agriculture Monitoring Simulation on Velxio](https://velxio.dev/samruddhigugale779/soilmoisturesensor/)
+
+**Concepts Learned:**
+- ESP32 ADC interfacing
+- Analog sensor data acquisition
+- Sensor calibration
+- Array manipulation
+- Moving average filtering
+- Conditional logic
+- State management
+- Hysteresis-based automation
+- Embedded system debugging
+
+**Simulation Platform:** Velxio
+
+**Testing Note:** Developed and tested using simulation. Physical hardware testing has not yet been performed.
+
+---
+
 ## 🛠️ Technology Stack
 
 | Category | Technologies |
@@ -114,7 +191,7 @@ An ESP32-based environmental monitoring system using a DHT22 sensor to measure t
 | Microcontroller | ESP32 |
 | Programming | Embedded C/C++ |
 | Framework | Arduino |
-| Sensors | DHT22 |
+| Sensors | DHT22, Capacitive Soil Moisture Sensor |
 | Simulation | Wokwi, Velxio |
 | Development | VS Code |
 | Version Control | Git, GitHub |
@@ -123,12 +200,17 @@ An ESP32-based environmental monitoring system using a DHT22 sensor to measure t
 
 - Microcontroller GPIO configuration
 - Digital input and output
+- Analog input and ADC
 - Sensor interfacing
 - Conditional logic and state management
 - Button debouncing
 - Time-based programming using `millis()`
+- Sensor calibration
+- Array manipulation
+- Moving average filtering
+- Hysteresis-based control
+- Threshold-based monitoring and automation
 - Serial communication and debugging
-- Threshold-based alert systems
 - Simulation-based testing
 - Project documentation and version control
 
@@ -151,8 +233,15 @@ ESP32-Embedded-Systems/
 │   ├── sketch.ino
 │   └── README.md
 │
+├── 03-Smart-Agriculture-Monitoring/
+│   ├── soil_moisture/
+│   │   └── soil_moisture.ino
+│   └── README.md
+│
 └── README.md
 ```
+
+---
 
 ## 🧪 Development & Testing
 
@@ -163,9 +252,26 @@ Testing includes:
 - Checking sensor readings
 - Testing different temperature and humidity conditions
 - Validating alert conditions
-- Checking LED response under normal and abnormal conditions
+- Checking LED responses
+- Testing soil moisture calculations
+- Verifying moving average filtering
+- Validating automated pump control and hysteresis
 
 **Note:** Simulation results demonstrate software behavior in the simulator. Physical hardware validation remains a future step.
+
+---
+
+## 🌐 Optional IoT Integration
+
+Some projects in this repository can be extended with IoT functionality.
+
+For example, the ESP32 Environmental Monitoring System can transmit sensor readings to a backend using Wi-Fi and HTTP communication.
+
+For a reusable software reference covering Flask, SQLite, and web-based sensor visualization, refer to my separate project:
+
+[**IoT Sensor Dashboard**](https://github.com/samruddhi81/IoT-Sensor-Dashboard)
+
+The dashboard is a separate software project and is not required for the embedded projects in this repository.
 
 ---
 
@@ -186,6 +292,6 @@ Future topics and planned projects:
 
 ## 🎯 Project Goal
 
-To develop practical embedded systems knowledge by building progressively more advanced projects, strengthening programming skills, and exploring the connection between electronics, firmware, and IoT applications.
+To develop practical embedded systems knowledge by building progressively more advanced projects, strengthening programming skills, and exploring the connection between electronics, firmware, automation, and IoT applications.
 
 ---
