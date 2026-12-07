@@ -234,8 +234,9 @@ ESP32-Embedded-Systems/
 │   └── README.md
 │
 ├── 03-Smart-Agriculture-Monitoring/
-│   ├── soil_moisture/
-│   │   └── soil_moisture.ino
+│   ├── diagram.json
+│   ├── libraries.txt
+│   ├── sketch.ino
 │   └── README.md
 │
 └── README.md
